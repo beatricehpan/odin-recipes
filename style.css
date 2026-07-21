@@ -1,3 +1,28 @@
 body {
     font-family: sans-serif;
+    box-sizing: border-box;
+    background-color: #f8def7;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    color: #5d273ce7;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ul {
+    border-color: rgb(4, 10, 8);
+    border-width: 20px;
+    margin: 20px;
+    padding: 20px;
+    background-color: pink;
+    list-style: none;
+}
+
+li {
+    margin: 8px;
+}
+
+a {
+    color: red;
 }
